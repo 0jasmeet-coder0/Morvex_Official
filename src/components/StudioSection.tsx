@@ -8,12 +8,14 @@ const studios = [
     title: 'NEXARIS STUDIO',
     description: 'Focused on cinematic storytelling and immersive worlds.',
     image: '/nexaris.jpg',
+    link: '/studios/nexaris'
   },
   {
     id: 2,
     title: 'ROBLOX STUDIO',
     description: 'Creating innovative multiplayer experiences for the next generation.',
     image: '/robloxstudio.jpg',
+    link: '/studios/eclypse'
   },
 ];
 
@@ -83,10 +85,11 @@ export default function StudiosSection() {
         <div className="grid md:grid-cols-3 gap-6">
 
           {studios.map((studio) => (
-            <div
-              key={studio.id}
-              className="border border-black/10 bg-white group cursor-pointer transition-all duration-500 hover:bg-black"
-            >
+            <Link
+            key={studio.id}
+            to={studio.link}
+            className="border border-black/10 bg-white group cursor-pointer transition-all duration-500 hover:bg-black block"
+          >
 
               {/* IMAGE */}
               <div className="relative h-[220px] overflow-hidden">
@@ -123,7 +126,7 @@ export default function StudiosSection() {
 
               </div>
 
-            </div>
+            </Link>
           ))}
 
         </div>

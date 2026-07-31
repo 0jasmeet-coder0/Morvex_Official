@@ -8,7 +8,7 @@ export default function KaironGames() {
   const heroRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    document.title = 'MOVEX || Kairon Games';
+    document.title = 'MOVEX || Eclypse Studio';
     setIsVisible(true);
   }, []);
 
@@ -60,7 +60,7 @@ export default function KaironGames() {
             Independent Studio
           </p>
           <h1 className="text-7xl md:text-9xl font-black tracking-tighter mb-8 leading-tight">
-            KAIRON
+            ECLYPSE
           </h1>
           <p className="text-2xl md:text-3xl font-light text-gray-300 mb-12">
             Innovative Interactive Worlds

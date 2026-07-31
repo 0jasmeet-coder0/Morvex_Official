@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowRight } from 'lucide-react';
+import { Link } from "react-router-dom";
 
 interface StudioCard {
   id: number;
@@ -14,12 +15,14 @@ const studios: StudioCard[] = [
     name: 'NEXARIS STUDIO',
     description: 'Specializing in immersive narrative experiences and psychological gameplay design.',
     logo: 'https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=400',
+    link: '/studios/nexaris'
   },
   {
     id: 2,
-    name: 'KAIRON GAMES',
+    name: 'ECLYPSE STUDIO',
     description: 'Creating innovative interactive worlds that push the boundaries of game design.',
     logo: 'https://images.pexels.com/photos/3861951/pexels-photo-3861951.jpeg?auto=compress&cs=tinysrgb&w=400',
+    link: '/studios/eclypse'
   },
 ];
 
@@ -86,9 +89,10 @@ export default function Studios() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 lg:gap-16">
             {studios.map((studio) => (
-              <div
+              <Link
                 key={studio.id}
-                className="group relative transition-all duration-500 cursor-pointer"
+                to={studio.link}
+                className="group relative transition-all duration-500 cursor-pointer block"
                 onMouseEnter={() => setHoveredCard(studio.id)}
                 onMouseLeave={() => setHoveredCard(null)}
               >
@@ -163,7 +167,7 @@ export default function Studios() {
                       : 'bg-white/0'
                   }`}></div>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>

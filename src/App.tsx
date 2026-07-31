@@ -25,19 +25,27 @@ import Press from "./pages/Press";
 import Blog from "./pages/Blog";
 import Studios from "./pages/Studios";
 import NexarisStudio from "./pages/NexarisStudio";
-import KaironGames from "./pages/KaironGames";
+import EclypseStudio from "./pages/EclypseStudio";
 import Careers from "./pages/Careers";
 import Contact from "./pages/Contact";
-
+import { useLayoutEffect } from "react";
+import { lenis } from "./components/SmoothScroll";
 
 function ScrollToTop() {
-  const { pathname } = useLocation();
+    const { pathname } = useLocation();
 
-  useEffect(() => {
-  window.scrollTo(0,0);
-  }, [pathname]);
+    useLayoutEffect(() => {
+        requestAnimationFrame(() => {
+            if (lenis) {
+                lenis.scrollTo(0, {
+                    immediate: true,
+                    force: true,
+                });
+            }
+        });
+    }, [pathname]);
 
-  return null;
+    return null;
 }
 
 
@@ -98,10 +106,10 @@ function AnimatedRoutes() {
         />
 
         <Route
-          path="/studios/kairon"
+          path="/studios/eclypse"
           element={
             <PageTransition>
-              <KaironGames />
+              <EclypseStudio />
             </PageTransition>
           }
         />

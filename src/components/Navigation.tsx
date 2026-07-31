@@ -116,7 +116,7 @@ export default function Navigation() {
                     className="block group/item relative z-10"
                   >
                     <p className="text-sm tracking-widest">
-                      KAIRON GAMES
+                      ECLYPSE STUDIO
                     </p>
 
                     <p className="text-xs text-white/40 mt-2">
@@ -377,11 +377,11 @@ export default function Navigation() {
                   </Link>
 
                   <Link
-                    to="/studios/kairon"
+                    to="/studios/eclypse"
                     onClick={() => setIsOpen(false)}
                     className="block text-sm text-white/60 hover:text-white transition-colors"
                   >
-                    KAIRON GAMES
+                    ECLYPSE STUDIO
                   </Link>
 
                 </div>
