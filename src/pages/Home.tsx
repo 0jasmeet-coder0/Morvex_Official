@@ -1,33 +1,16 @@
-import CinematicHero from "../components/CinematicHero";
-import NewsSection from "../components/NewsSection";
-import StudioSection from "../components/StudioSection";
-import About from "../components/About";
-import ProjectsGrid from "../components/ProjectsGrid";
-import Reveal from "../components/Reveal";
+import { useEffect } from 'react';
+import Story from '../components/story/Story';
+import StudioSection from '../components/StudioSection';
 
 export default function Home() {
+  useEffect(() => {
+    document.title = 'MORVEX';
+  }, []);
+
   return (
     <>
-
-      {/* Hero stays immediate */}
-      <CinematicHero />
-
-      <Reveal>
-        <NewsSection />
-      </Reveal>
-
-      <Reveal>
-        <StudioSection />
-      </Reveal>
-
-      <Reveal>
-        <About />
-      </Reveal>
-
-      <Reveal>
-        <ProjectsGrid />
-      </Reveal>
-
+      <Story />
+      <StudioSection />
     </>
   );
 }
