@@ -32,43 +32,13 @@
   }
 }
 
-@media (pointer: fine) {
-  *, button, a { cursor: none; }
+*{
+cursor:none;
 }
 
-/* Hide the custom cursor and its glow on touch screens. */
-@media (pointer: coarse) {
-  .z-\[999999\], .z-\[999\] { display: none; }
-}
-
-@layer components {
-  .hero-title {
-    @apply text-[18vw] md:text-[13vw] font-black leading-none tracking-tight;
-    text-shadow: 0 0 60px rgba(129, 140, 248, 0.55);
-  }
-
-  .chapter-title {
-    @apply mt-6 text-5xl md:text-7xl font-black tracking-tighter leading-tight;
-  }
-
-  .world-card {
-    @apply h-full rounded-2xl border border-white/10 p-8;
-    background:
-      radial-gradient(circle at var(--mx, 50%) var(--my, 0%), rgba(129, 140, 248, 0.22), transparent 60%),
-      rgba(5, 5, 12, 0.72);
-    transition: transform 0.25s ease-out, border-color 0.3s;
-  }
-
-  .world-card:hover {
-    border-color: rgba(165, 180, 252, 0.5);
-  }
-
-  .story-glow {
-    @apply absolute inset-0;
-    background:
-      radial-gradient(circle at 50% 50%, rgba(79, 70, 229, 0.28), transparent 55%),
-      radial-gradient(circle at 80% 20%, rgba(147, 51, 234, 0.18), transparent 40%);
-  }
+button,
+a{
+cursor:none;
 }
 
 body {
